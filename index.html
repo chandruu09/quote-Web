@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quotable – Find a quote worth keeping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Quotable</h1>
+    <button id="favToggle" class="ghost" aria-pressed="false">Favorites (<span id="favCount">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="stage" aria-live="polite">
+      <blockquote class="card">
+        <p id="quoteText" class="quote"></p>
+        <footer>
+          <cite id="quoteAuthor"></cite>
+          <span id="quoteCat" class="tag"></span>
+        </footer>
+      </blockquote>
+      <div class="actions">
+        <button id="newBtn" class="primary">New quote</button>
+        <button id="copyBtn" class="ghost">Copy</button>
+        <a id="shareBtn" class="ghost btn" target="_blank" rel="noopener">Share on X</a>
+        <button id="likeBtn" class="ghost" aria-pressed="false">Save</button>
+      </div>
+      <p id="toast" class="toast" role="status"></p>
+    </section>
+
+    <section class="browse">
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search by word or author" aria-label="Search quotes">
+        <div id="chips" class="chips" role="group" aria-label="Categories"></div>
+      </div>
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty" hidden>No quotes match. Try a different word or category.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
