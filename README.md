@@ -1,4 +1,4 @@
-# Quotable
+# Quotable - https://chandruu09.github.io/quote-Web/
 
 A simple quote website built with only HTML, CSS, and JavaScript. No frameworks, no backend, no build step.
 
